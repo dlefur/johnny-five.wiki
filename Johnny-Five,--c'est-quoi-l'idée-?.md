@@ -19,6 +19,8 @@ Pour un projet communiquant entre Arduino et le navigateur, on se servira princi
 ## Des limitations
 
 L'idée ici est d'utiliser **Arduino connecté à l'ordinateur via un câble USB**. C'est une contrainte forte pour bon nombre de projets.
+
 Nodejs étant basée sur une gestion des événements non bloquante, ceci et le plus souvent un avantage mais est parfois déroutant car on a perdu l'aspect séquentiel des événements. Il faut donc en tenir compte par moment.
+
 Enfin, même si Johnny-Five gère la plupart des composants courants, il faut tout de même jeter un œil sur le site officiel ou faire une recherche pour savoir comment procéder
 
