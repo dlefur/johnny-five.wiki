@@ -1,6 +1,6 @@
 ## Installer NodeJS
 
-NodeJS est l'outil central. Il vaut mieux ne pas utiliser une version trop ancienne pour pouvoir profiter des dernières nouveautés. Pour ma part, je travaille sous Ubuntu.
+NodeJS est l'outil central. Il vaut mieux ne pas utiliser une version trop ancienne pour pouvoir profiter des dernières nouveautés. Pour ma part, je travaille sous Ubuntu avec la version 8.
 
 Une fois l'installation terminée, si tout va bien, dans un  terminal : 
 `node -v`
@@ -12,7 +12,7 @@ renvoie votre numéro de version.
 
 * Aller ensuite dans ce dossier.
 
-* Lancer la commande `npm init`. Pour l'instant, il suffit de répondre en laissant toutes les valeurs par défaut. cette commande va créer un fichier **package.json** qui servira à lancer votre application mais aussi à gérer les dépendances pour une autre installation.
+* Lancer la commande `npm init`. Pour l'instant, il suffit de répondre en laissant toutes les valeurs par défaut. Cette commande va créer un fichier **package.json** qui servira à lancer votre application mais aussi à gérer les dépendances pour une autre installation.
 
 * Pour ajouter le module **johnny-five** et que cela soit pris en compte dans le fichier **package.json**, il faut lancer la commande `npm i --save johnny-five`. Vous le verrez apparaître désormais comme dépendance dans le fichier précédent.
 
@@ -37,7 +37,7 @@ board.on("ready", function() {
 
 * Connecter Arduino à l'ordinateur.
 
-* Dans le terminal, positionné dans le dossier du rojet, lancer la commande `npm start` ou `node server.js`.
+* Dans le terminal, positionné dans le dossier du projet, lancer la commande `npm start` ou `node server.js`.
 
 * Si tout va bien, votre led 13 doit clignoter. Bravo !
 
