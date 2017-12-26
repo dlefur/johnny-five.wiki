@@ -18,6 +18,8 @@ renvoie votre numéro de version.
 
 * Si votre projet utilise d'autres modules, il faut recommencer cette dernière étape.
 
+* Si vous avez repris un fichier **package.json** d'un autre projet, la commande `npm install` installera tous les modules d'un seul coup.
+
 * Le  fichier de configuration a choisi comme nom par défaut de votre script **server.js**. Il faut donc créer ce fichier à la racine de votre projet. Prenons l'exemple donné sur le site officiel : 
 
 ```javascript
