@@ -8,7 +8,7 @@ Si l'idée est de travailler dans cette dernière configuration, pourquoi ne pas
 
 ## NodeJS, Johnny-Five, c'est quoi ?
 
-
+[NodeJS](https://nodejs.org/fr/) est un outil écrit en Javascript, dis
 Johnny-Five est un module de l'outil Nodejs. Les deux outils sont écrits en Javascript.
 Alors, que vient donc faire Javascript chez Arduino ?
 
