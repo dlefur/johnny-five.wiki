@@ -5,14 +5,14 @@ On pourra ensuite recommencer avec les autres dossiers **Dlf_xxx**.
 ## Les fichiers
 
 Les fichiers sont à récupérer [ici](https://github.com/dlefur/johnny-five/tree/master/Dlf_led).
+Mais le plus simple est de récupérer [l'ensemble du dépôt](https://github.com/dlefur/johnny-five/archive/master.zip).
 
-Il faut placer ces fichiers dans un dossier propre à ce projet.
 
 ## Installation des modules
 
 _Pré-requis : avoir installé NodeJS sur son ordinateur_
 
-Dans un terminal, positionné dans le dossier du projet, lancer la commande `npm install`.
+Dans un terminal, positionné dans le dossier du projet (**Dlf_led/**), lancer la commande `npm install`.
 
 ## Préparation d'Arduino
 
