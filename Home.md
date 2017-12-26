@@ -6,4 +6,4 @@ Dans ce wiki, nous allons résumer les principales étapes de l'utilisation d'Ar
 
 * [Fichiers de mes projets](https://github.com/dlefur/johnny-five/wiki/Fichiers-de-mes-projets)
 
-* [Comment utiliser un projet : contrôle d'une led](https://github.com/dlefur/johnny-five/wiki/Comment-utiliser-un-projet-:-contr%C3%B4le-d'une-led)
+* [Comment utiliser un de mes projets : contrôle d'une led](https://github.com/dlefur/johnny-five/wiki/Comment-utiliser-un-projet-:-contr%C3%B4le-d'une-led)
