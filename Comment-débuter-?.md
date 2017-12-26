@@ -21,8 +21,16 @@ renvoie votre numéro de version.
 * Le  fichier de configuration a choisi comme nom par défaut de votre script **server.js**. Il faut donc créer ce fichier à la racine de votre projet. Prenons l'exemple donné sur le site officiel : 
 
 ```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
+var five = require("johnny-five"),
+    board = new five.Board();
+
+board.on("ready", function() {
+  // Create an Led on pin 13
+  var led = new five.Led(13);
+
+  // Strobe the pin on/off, defaults to 100ms phases
+  led.strobe();
+});
 ```
 
 
