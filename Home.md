@@ -4,4 +4,4 @@ Dans ce wiki, nous allons résumer les principales étapes de l'utilisation d'Ar
 
 * [Comment créer un projet ?](https://github.com/dlefur/johnny-five/wiki/Comment-cr%C3%A9er-un-projet-%3F)
 
-* 
+* [Fichiers de mes projets](https://github.com/dlefur/johnny-five/wiki/Fichiers-de-mes-projets)
