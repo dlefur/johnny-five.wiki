@@ -33,4 +33,9 @@ board.on("ready", function() {
 });
 ```
 
+* Connecter Arduino à l'ordinateur.
+
+* Dans le terminal, positionné dans le dossier du rojet, lancer la commande `npm start` ou `node server.js`.
+
+* Si tout va bien, votre led 13 doit clignoter. Bravo !
 
