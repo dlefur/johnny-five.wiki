@@ -16,4 +16,19 @@ renvoie votre numéro de version.
 
 * Pour ajouter le module **johnny-five** et que cela soit pris en compte dans le fichier **package.json**, il faut lancer la commande `npm i --save johnny-five`. Vous le verrez apparaître désormais comme dépendance dans le fichier précédent.
 
+* Si votre projet utilise d'autres modules, il faut recommencer cette dernière étape.
+
+* Le  fichier de configuration a choisi comme nom par défaut de votre script **server.js**. Il faut donc créer ce fichier à la racine de votre projet. Prenons l'exemple donné sur le site officiel :+ 
+
+`var five = require("johnny-five"),
+    board = new five.Board();
+
+board.on("ready", function() {
+  // Create an Led on pin 13
+  var led = new five.Led(13);
+
+  // Strobe the pin on/off, defaults to 100ms phases
+  led.strobe();
+});`
+
 
