@@ -18,9 +18,10 @@ renvoie votre numéro de version.
 
 * Si votre projet utilise d'autres modules, il faut recommencer cette dernière étape.
 
-* Le  fichier de configuration a choisi comme nom par défaut de votre script **server.js**. Il faut donc créer ce fichier à la racine de votre projet. Prenons l'exemple donné sur le site officiel :+ 
+* Le  fichier de configuration a choisi comme nom par défaut de votre script **server.js**. Il faut donc créer ce fichier à la racine de votre projet. Prenons l'exemple donné sur le site officiel : 
 
-`var five = require("johnny-five"),
+`
+var five = require("johnny-five"),
     board = new five.Board();
 
 board.on("ready", function() {
@@ -29,6 +30,7 @@ board.on("ready", function() {
 
   // Strobe the pin on/off, defaults to 100ms phases
   led.strobe();
-});`
+});
+`
 
 
