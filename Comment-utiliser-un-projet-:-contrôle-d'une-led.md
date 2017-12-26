@@ -1,3 +1,7 @@
+Dans cette page, nous expliquerons comment utiliser un de mes projets. Comme exemple on prendre le dossier **Dlf_led** permettant de contrôler une led depuis son navigateur.
+
+On pourra ensuite recommencer avec les autres dossiers **Dlf_xxx**.
+
 ## Les fichiers
 
 Les fichiers sont à récupérer [ici](https://github.com/dlefur/johnny-five/tree/master/Dlf_led).
