@@ -30,4 +30,7 @@ On peut alors normalement allumer et éteindre la led en utilisant les deux bout
 
 On peut utiliser les outils de développement du navigateur (F12) pour accéder notamment à la console. On y voit les messages de console venant du client, c'est-à-dire du fichier **code.js**.
 
+## Fermeture du projet
+
+Dans le terminal, taper deux fois **Ctrl+C**.
 
