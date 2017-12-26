@@ -22,8 +22,12 @@ Pour ce projet, il suffit de brancher une led (avec sa résistance) sur la patte
 
 Dans un terminal, positionné dans le dossier du projet, lancer la commande `npm start` ou `node server.js`.
 
-On pourra voir dans le terminal les messages de console venant du script **server.js**.
+On pourra voir dans le terminal les messages de console venant du fichier **server.js**.
 
-Dans le navigateur, ouvrir la page **http://localhost:3000/**
+Dans le navigateur, ouvrir la page **http://localhost:3000/**.
+
+On peut alors normalement allumer et éteindre la led en utilisant les deux boutons.
+
+On peut utiliser les outils de développement du navigateur (F12) pour accéder notamment à la console. On y voit les messages de console venant du client, c'est-à-dire du fichier **code.js**.
 
 
