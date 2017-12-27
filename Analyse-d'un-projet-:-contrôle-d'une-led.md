@@ -89,12 +89,57 @@ On y voit deux types de sockets :
 * `socket.on()` : le serveur reçoit une requête du client qu'il traite de la façon indiquée.
 * `socket.emit()` : le serveur émet une requête vers le client que ce dernier traitera dans le fichier **code.js**.
 
+## Traitement côté client
+L'analyse des événements se fait dans le fichier code.js : 
+
+```javascript
+//Initialisation du socket
+var socket = io.connect();
+
+socket.on('news', function (data) {
+	console.log(data.message);
+});
 
 
+//Variables des composants
+var boutonOn=document.getElementById('boutonOn');
+var boutonOff=document.getElementById('boutonOff');
+
+//Configuration initiale des boutons
+boutonOff.disabled=true;
+boutonOn.focus();
 
 
+//Évément du boutonOn
+boutonOn.addEventListener('click',function(event){
+	console.log('LED ON');
+	socket.emit('led:on');
+	boutonOn.disabled=true;
+	boutonOff.disabled=false;
+	boutonOff.focus();
+	event.preventDefault(); //évite l'action par défaut.
+	event.stopPropagation(); // stoppe la propagation de l'événement.
+});
 
 
+//Évément du boutonOff
+boutonOff.addEventListener('click',function(event){
+	console.log('LED OFF');
+	socket.emit('led:off');
+	boutonOff.disabled=true;
+	boutonOn.disabled=false;
+	boutonOn.focus();
+	event.preventDefault(); //évite l'action par défaut.
+	event.stopPropagation(); // stoppe la propagation de l'événement.
+});
+```
+Le fichier commence par l'initialisation de **socket.io**.
+
+On y voit également deux types de sockets : 
+* `socket.on()` : le client reçoit une requête du serveur qu'il traite de la façon indiquée.
+* `socket.emit()` : le client émet une requête vers le serveur que ce dernier traitera dans le fichier **server.js**.
+
+Par ailleurs, on voit le traitement des événements.
 
 
 
