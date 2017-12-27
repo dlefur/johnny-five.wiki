@@ -139,6 +139,8 @@ On y voit également deux types de sockets :
 * `socket.on()` : le client reçoit une requête du serveur qu'il traite de la façon indiquée.
 * `socket.emit()` : le client émet une requête vers le serveur que ce dernier traitera dans le fichier **server.js**.
 
+Quel que soit le sens de communication, un `socket.on()` doit correspondre à un `socket.emit()`, les deux utilisant le même label.
+
 Par ailleurs, on voit le traitement des événements.
 
 
