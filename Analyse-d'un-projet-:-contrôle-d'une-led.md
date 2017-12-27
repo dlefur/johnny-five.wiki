@@ -44,7 +44,7 @@ var led;
 
  var board = new five.Board(); 
 
-//A la comnnection d'Arduino 
+//A la connexion d'Arduino 
 board.on("ready", function() {  
     console.log('Arduino connected');
     led = new five.Led(2); // une led branchée sur D2
@@ -58,3 +58,44 @@ board.on("exit", function() {
 });
  
 ```
+
+## Gestion des requêtes côté serveur
+
+La fin du fichier **server.js** indique la gestion des requêtes via **socket.io** côté serveur.
+
+```javascript
+//Socket connection handler
+io.on('connection', function (socket) {  
+    socket.emit('news', { message: "Connection établie !" });
+    console.log("socket : " + socket.id);
+        
+    //Allumage de la led
+    socket.on('led:on', function (data) {
+        led.on();
+        console.log('LED ON RECEIVED');
+    });
+ 
+    //Éteignement de la led
+    socket.on('led:off', function (data) {
+        led.off();
+        console.log('LED OFF RECEIVED');
+ 
+    });
+});
+
+```
+
+On y voit deux types de sockets : 
+* `socket.on()` : le serveur reçoit une requête du client qu'il traite de la façon indiquée.
+* `socket.emit()` : le serveur émet une requête vers le client que ce dernier traitera dans le fichier **code.js**.
+
+
+
+
+
+
+
+
+
+
+
