@@ -3,9 +3,20 @@
 On a besoin en plus des paquets habituels des paquets **firmata** et **etherport-client** : 
 
 ```
-> npm init
-> npm i --save socket.io
+npm init
+npm i --save socket.io
+npm i --save express
+npm i --save johnny-five
+npm i --save firmata
+npm i --save etherport-client
 ```
+
+## Branchement
+
+Pour ce projety qui fait clignoter une led, il suffit de la brancher sur la patte **GPIO 3**.
+
+<span style="color:red">some **Attention : le nom figure en dessous de la plaque !** text</span>
+
 
 
 
