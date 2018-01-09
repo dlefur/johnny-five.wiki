@@ -76,3 +76,11 @@ board.on("ready", function() {
     led.blink(1000);
 });
 ```
+
+## Lancement
+
+Depuis un terminal, positionné dans le dossier du projet, taper : 
+
+```
+node exemple.js
+```
