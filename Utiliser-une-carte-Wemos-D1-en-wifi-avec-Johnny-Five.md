@@ -12,16 +12,27 @@ Je vous conseille de travaille avec une version récente d'Arduino. la version p
 
 * Brancher la plaque Wemos.
 
+Dans le menu "Outils" : 
+
 * Choisir le bon type de plaque, pour moi "Wemos D1 R1".
 
 * Choisir la vitesse : "115 200".
 
 * Ne pas oublier de sélectionner le port de connexion !
 
+Dans le menu "Fichier",
+
 * Choisir l'exemple  **Exemples -> Firmata -> StandardFirmataWifi**.
 
-* Configurer le fichier **WifiConfig.h**
-** gr
+Configurer le fichier **WifiConfig.h** : 
+
+* STEP 3 : mettre votre nom de réseau wifi (ligne 119)
+
+* STEP 4 : choisir l'adresse IP de la plaque (lignes 126,127,128 à décommenter et modifier)
+
+* STEP 5 : modifier si besoin le port (ligne 133)
+
+* STEP 6 : mettre le mot de passe wifi (ligne 150)
 
 
 ## Le paquets nécessaires
