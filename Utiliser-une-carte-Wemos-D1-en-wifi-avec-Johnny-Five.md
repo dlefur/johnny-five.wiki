@@ -35,7 +35,7 @@ var board = new five.Board({
 
 board.on("ready", function() {
     console.log("READY!");
-    var led = new five.Led(2);
-    led.blink(500);
+    var led = new five.Led(3);
+    led.blink(1000);
 });
 ```
