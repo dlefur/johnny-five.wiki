@@ -1,8 +1,27 @@
 ## Préparation d'Arduino IDE
 
-je vous conseille de travaille avec une version récente d'Arduino. la version par défaut d'Arduino IDE sous Ubuntu ne fonctionne pas. Il faut télécharger une version depuis
+Je vous conseille de travaille avec une version récente d'Arduino. la version par défaut d'Arduino IDE sous Ubuntu ne fonctionne pas. Il faut télécharger une version depuis <https://www.arduino.cc/en/Main/Software>, pour moi, la version Linux 64 bits.
 
-Dans les préférences d'Arduino IDE, ajouter l'URL : <http://arduino.esp8266.com/stable/package_esp8266com_index.json>.
+* Dans les préférences d'Arduino IDE, ajouter pour la gestion des cartes l'URL : <http://arduino.esp8266.com/stable/package_esp8266com_index.json>.
+
+* Aller dans, Outils -> Type de carte -> Gestionnaire de carte.
+
+* Rechercher et installer le paquet Esp8266.
+
+## Préparation de la plaque Wemos
+
+* Brancher la plaque Wemos.
+
+* Choisir le bon type de plaque, pour moi "Wemos D1 R1".
+
+* Choisir la vitesse : "115 200".
+
+* Ne pas oublier de sélectionner le port de connexion !
+
+* Choisir l'exemple  **Exemples -> Firmata -> StandardFirmataWifi**.
+
+* Configurer le fichier **WifiConfig.h**
+** gr
 
 
 ## Le paquets nécessaires
