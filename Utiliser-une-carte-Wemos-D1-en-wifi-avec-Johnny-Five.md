@@ -15,9 +15,7 @@ npm i --save etherport-client
 
 Pour ce projety qui fait clignoter une led, il suffit de la brancher sur la patte **GPIO 3**.
 
-<span style="color:red"> **Attention : le nom figure en dessous de la plaque !** </span>
-
-<span style=“color:green;”> text goes here</span>
+**Attention : le nom figure en dessous de la plaque !**
 
 
 ## Le fichier example.js
