@@ -2,10 +2,10 @@
 
 On a besoin en plus des paquets habituels des paquets **firmata** et **etherport-client** : 
 
-`
+```
 > npm init
 > npm i --save socket.io
-`
+```
 
 
 
