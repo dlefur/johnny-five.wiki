@@ -32,7 +32,7 @@ Configurer le fichier **WifiConfig.h** :
 
 * STEP 5 : modifier si besoin le port (ligne 133)
 
-* STEP 6 : mettre le mot de passe wifi (ligne 150)
+* STEP 6 : mettre le mot de passe wifi (ligne 151)
 
 
 ## Le paquets nécessaires
