@@ -1,3 +1,10 @@
+## Préparation d'Arduino IDE
+
+je vous conseille de travaille avec une version récente d'Arduino. la version par défaut d'Arduino IDE sous Ubuntu ne fonctionne pas. Il faut télécharger une version depuis
+
+Dans les préférences d'Arduino IDE, ajouter l'URL : <http://arduino.esp8266.com/stable/package_esp8266com_index.json>.
+
+
 ## Le paquets nécessaires
 
 On a besoin en plus des paquets habituels des paquets **firmata** et **etherport-client** : 
