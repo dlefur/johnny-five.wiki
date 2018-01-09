@@ -1,4 +1,15 @@
-# Le paquets nécessaires
+## Le paquets nécessaires
+
+On a besoin en plus des paquets habituels des paquets **firmata** et **etherport-client** : 
+
+`
+> npm init
+> npm i --save socket.io
+`
+
+
+
+## Le fichier example.js
 
 ```javascript 
 var five = require("johnny-five");
